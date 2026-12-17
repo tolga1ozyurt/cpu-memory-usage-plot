@@ -1,0 +1,25 @@
+gitignore
+# Qt Creator user-specific files
+*.pro.user*
+*.CMakeLists.txt.user*
+CMakeLists.txt.user*
+*.qbs.user*
+
+# Build directories and compiled binaries
+build/
+*-build-*/
+debug/
+release/
+*.o
+*.obj
+*.exe
+*.app
+*.so
+*.dylib
+*.dll
+
+# Generated Qt files
+moc_*
+qrc_*
+ui_*
+Makefile*
